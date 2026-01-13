@@ -1,0 +1,60 @@
+:root {
+  /* Soft Pastel Color Palette */
+  --color-lavender: #E8D5FF;
+  --color-lavender-dark: #D4B8F0;
+  --color-peach: #FFE5D9;
+  --color-peach-dark: #FFD4C2;
+  --color-mint: #D4F1C5;
+  --color-mint-dark: #B8E5A3;
+  --color-sky: #D0E7FF;
+  --color-sky-dark: #B3D9FF;
+  --color-rose: #FFD9E8;
+  --color-rose-dark: #FFC2D9;
+  
+  /* Accent Colors (Deeper tones for contrast) */
+  --color-accent: #B886D9;
+  --color-accent-light: #E8D5FF;
+  --color-accent-dark: #9A6BB8;
+  
+  /* Background Colors */
+  --color-bg-primary: #FEFBF9;
+  --color-bg-secondary: rgba(255, 255, 255, 0.7);
+  --color-bg-tertiary: #FFF9F5;
+  
+  /* Text Colors */
+  --color-text: #3D3D3D;
+  --color-text-secondary: #6B6B6B;
+  --color-text-light: #9A9A9A;
+  
+  /* Border & Divider */
+  --color-border: rgba(232, 213, 255, 0.3);
+  --color-border-light: rgba(232, 213, 255, 0.15);
+  
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(232, 213, 255, 0.2);
+  --shadow-medium: 0 8px 30px rgba(232, 213, 255, 0.25);
+  --shadow-strong: 0 12px 40px rgba(184, 134, 217, 0.2);
+  
+  /* Typography */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Work Sans', sans-serif;
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 4rem;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 30px;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}
